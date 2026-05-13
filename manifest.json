@@ -1,0 +1,24 @@
+{
+  "name": "Scout — Discover & Earn",
+  "short_name": "Scout",
+  "description": "Find top-rated restaurants, cafés, hotels & movies near you. Review and earn real rewards.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#6C47FF",
+  "background_color": "#F8FAFC",
+  "lang": "en",
+  "categories": ["food", "lifestyle", "travel", "entertainment"],
+  "icons": [
+    { "src": "https://placehold.co/192x192/6C47FF/FFFFFF?text=S", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://placehold.co/512x512/6C47FF/FFFFFF?text=S", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "screenshots": [
+    { "src": "https://placehold.co/390x844/F8FAFC/6C47FF?text=Scout+Home", "sizes": "390x844", "type": "image/png", "form_factor": "narrow" }
+  ],
+  "shortcuts": [
+    { "name": "Discover Places", "url": "/", "description": "Browse top-rated places near you" },
+    { "name": "My Rewards",      "url": "/", "description": "View your points and coupons" }
+  ]
+}

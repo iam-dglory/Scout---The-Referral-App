@@ -1,0 +1,39 @@
+{
+  "packageId": "app.scout.android",
+  "host": "scout-app.netlify.app",
+  "name": "Scout",
+  "launcherName": "Scout",
+  "display": "standalone",
+  "themeColor": "#6C47FF",
+  "navigationColor": "#6C47FF",
+  "navigationColorDark": "#6C47FF",
+  "navigationDividerColor": "#6C47FF",
+  "navigationDividerColorDark": "#6C47FF",
+  "backgroundColor": "#F8FAFC",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://scout-app.netlify.app/icons/icon-512.png",
+  "maskableIconUrl": "https://scout-app.netlify.app/icons/icon-512-maskable.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "scout"
+  },
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "orientation": "portrait",
+  "shortcuts": [
+    {
+      "name": "Discover",
+      "short_name": "Discover",
+      "url": "/#discover",
+      "icons": [{ "src": "/icons/shortcut-discover.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "My Rewards",
+      "short_name": "Rewards",
+      "url": "/#rewards",
+      "icons": [{ "src": "/icons/shortcut-rewards.png", "sizes": "96x96" }]
+    }
+  ]
+}
